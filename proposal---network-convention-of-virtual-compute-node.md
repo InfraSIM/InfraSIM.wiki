@@ -23,12 +23,13 @@ NIC names in vBMC perspective:
 NIC names in QEMU VM perspective:
 * Bind to 3rd and 4th and above NICs for its purpose; it can boot/PXE from 3rd (vBMC view) NIC;
 
-NIC naming convention - proposal
+NIC naming convention - proposal:
+
 Update udev rule in vBMC VM so that start script of QEMU can easily bind to them.
-1. eth_admin
-2. eth0
-3. eth1
-4. eth2
+* eth_admin
+* eth0
+* eth1
+* eth2
 
 # API
 
