@@ -17,11 +17,11 @@ What we ultimate wanted is to come out one network/NIC convention for all virtua
  * 4th and all other NICs are used for attaching to data network and are all part of QEMU VM
 
 NIC names in vBMC perspective:
-1st NIC and 2nd NIC are exclusively used by vBMC and only 2nd NIC is for BMC/IPMI traffic;
-3rd and 4th are attached to QEMU VM;
+* 1st NIC and 2nd NIC are exclusively used by vBMC and only 2nd NIC is for BMC/IPMI traffic;
+* 3rd and 4th are attached to QEMU VM;
 
 NIC names in QEMU VM perspective:
-Bind to 3rd and 4th and above NICs for its purpose; it can boot/PXE from 3rd (vBMC view) NIC;
+* Bind to 3rd and 4th and above NICs for its purpose; it can boot/PXE from 3rd (vBMC view) NIC;
 
 NIC naming convention - proposal
 Update udev rule in vBMC VM so that start script of QEMU can easily bind to them.
