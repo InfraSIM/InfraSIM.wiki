@@ -14,7 +14,15 @@ Then proposal here is to package virtual compute node as a application. We shoul
 
 # Goals
 
+* InfraSIM package for virtual compute node implementation. It can be installed into user existing environment - based on a standard Linux distribution.
+* Virtual compute node functionalities can be tested on base OS where infrasim application is running
+* Central configuration description file for Virtual compute node: processor/memory/disks/booting device/BMC personality/NIC, etc
+* Control-able Standard service like, infrasim-vbmc, infrasim-vhost, infrasim-redfish, etc
 
 
+# API
+* InfraSIM Python package
+* deb packages for QEMU and OpenIPMI
+* Configuation file 
 
-# APIAPI
+
