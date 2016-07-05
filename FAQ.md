@@ -1,6 +1,6 @@
 ### Why did EMC develop InfraSIM? 
 
-       InfraSIM is developed to solve the challenges of cost, time to market, lacking of flexibility and low automation level when working with bare-metal infrastructure. InfraSIM allows you to deploy virtualized infrastructures consisting of simulated servers, storage devices, switches and smart PDUs (Power Distribution Units). You can use it to create development and test environments that simulate the physical environment where your product will eventually be deployed.
+  InfraSIM is developed to solve the challenges of cost, time to market, lacking of flexibility and low automation level when working with bare-metal infrastructure. InfraSIM allows you to deploy virtualized infrastructures consisting of simulated servers, storage devices, switches and smart PDUs (Power Distribution Units). You can use it to create development and test environments that simulate the physical environment where your product will eventually be deployed.
 
 2.	Did EMC organically develop it or was the technology acquired through acquisition? 
        EMC leveraged QEMU, OpenIPMI among others open source projects to develop the InfraSIM and it is the open source project hosted at Github.com. 
